@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <meta charset="utf-8">
-  <title>Accesibilidad Ejemplos mal</title>
+  <title>Accesibilidad</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
-<header>
+  <header>
   <h1>Accesibilidad Ejemplos mal</h1>
 
   <h1>Elementos repetitivos - Ejemplo mal</h1>
@@ -127,180 +126,221 @@
     </map>
   </section>
 
-  <section id="imagenes">
-    <h2>Imágenes - Ejemplo mal</h2>
+    <section id="imagenes" aria-labelledby="imagenes">
+      <h2 id="imagenes">Imágenes</h2>
+      <nav aria-label="Navegación por flechas">
+        <a href="#"><img src="./img/flecha-izq.gif" alt="Ir a la sección anterior"></a>
+        <a href="#">Índice</a>
+        <a href="#"><img src="./img/flecha-der.gif" alt="Ir a la siguiente sección"></a>
+      </nav>
 
-    <p>
-      <a href="#"><img src="img/flecha-izq.gif" alt="Flecha roja que apunta a la izquierda" /></a>
-      <a href="#">Índice</a>
-      <a href="#"><img src="img/flecha-der.gif" alt="Flecha roja que apunta a la derecha" /></a>
-    </p>
-  
-    <p>
-      Menu:
-      <br />
-      <br />
-      <a href="#"><img src="img/logo.png" alt="Únete" />Únete</a>
-      <br />
-      <a href="#"><img src="img/logo.png" alt="Equipo" />Equipo</a>
-      <br />
-      <a href="#"><img src="img/logo.png" alt="Contacto" />Contacto</a>
-      <br />
-      <a href="#"><img src="img/logo.png" alt="Síguenos" />Síguenos</a>
-    </p>
-  
-    <p>Teléfono de contacto:<img src="img/telefono.gif" alt="Teléfono de contacto" /></p>  
-  </section>
-
-  <section id="enlace">
-    <h2>Enlace - Ejemplo mal</h2>
-
-    <h3>A mi hija mayor se le ha caido su primer diente</h3>
-  
-    <p>Estabamos desayunando cuando de repente sucedió.
-      <a href="#">Más información.</a>
-    </p>
-  
-    <h3>A mi hija pequeña le ha salido su primera muela</h3>
-  
-    <p>Después de comer, la pequeña dijo que le molestaba la boca.
-      <a href="#">Más información.</a>
-    </p>
-  </section>
-
-  <section id="organizacion">
-    <h2>Organización</h2>
-
-    <h3>Nombre de la empresa</h3>
-    <h4>Eslogan de la empresa</h4>
-  
-    <nav>
       <ul>
-        <article id="noticia1">Noticia 1</article>
-        <li>Desarrollo de la noticia 1</li>
-        <article id="noticia2">Noticia 2</article>
-        <li>Desarrollo de la noticia 2</li>
+        <li><a href="#"><img src="./img/logo.png" alt="" aria-hidden="true"> Únete</a></li>
+        <li><a href="#"><img src="./img/logo.png" alt="" aria-hidden="true"> Equipo</a></li>
+        <li><a href="#"><img src="./img/logo.png" alt="" aria-hidden="true"> Contacto</a></li>
+        <li><a href="#"><img src="./img/logo.png" alt="" aria-hidden="true"> Síguenos</a></li>
       </ul>
-    </nav>
-  </section>
 
-  <section id="diagramas">
-    <h2>Diagramas - Ejemplo mal</h2>
+      <p>Teléfono de contacto: <img src="./img/telefono.gif" alt="Icono de teléfono"></p>
+    </section>
 
-    <img src="img/disenio-centrado-usuario.png" alt="Diagrama de Diseño Centrado en el Usuario">
-  </section>
+    <hr>
 
-  <section id="tablas">
-    <h2>Tablas - Ejemplo mal</h2>
+    <section id="enlace" aria-labelledby="enlaces">
+      <h2 id="enlaces">Enlaces</h2>
 
-    <table>
-      <thead>
-        <tr>
-          <td></td>
-          <td><strong>Lunes</strong></td>
-          <td><strong>Martes</strong></td>
-          <td><strong>Miércoles</strong></td>
-          <td><strong>Jueves</strong></td>
-          <td><strong>Viernes</strong></td>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>10:00</strong></td>
-          <td>Matemáticas</td>
-          <td>Matemáticas</td>
-          <td>Matemáticas</td>
-          <td>Matemáticas</td>
-          <td>Matemáticas</td>
-        </tr>
-        <tr>
-          <td><strong>11:00</strong></td>
-          <td>Lengua</td>
-          <td>Lengua</td>
-          <td>Lengua</td>
-          <td>Lengua</td>
-          <td>Lengua</td>
-        </tr>
-        <tr>
-          <td><strong>12:00</strong></td>
-          <td>C.Sociales</td>
-          <td>C.Naturales</td>
-          <td>C.Sociales</td>
-          <td>C.Naturales</td>
-          <td>Deporte</td>
-        </tr>
-        <tr>
-          <td><strong>13:00</strong></td>
-          <td>Inglés</td>
-          <td>Inglés</td>
-          <td>Inglés</td>
-          <td>Inglés</td>
-          <td>Músic</td>
-        </tr>
-      </tbody>
-    </table>
-  
-    <p>En esta tabla puede verse el horario de la clase 3ºA</p>
-  </section>
+      <article>
+        <h3>Mi hija mayor perdió su primer diente</h3>
+        <p>Estábamos desayunando cuando sucedió. 
+          <a href="#" aria-label="Leer más sobre la caída del primer diente de mi hija mayor">Más información</a>
+        </p>
+      </article>
 
-  <section id="contraste">
-    <h2>Contraste - Ejemplo Mal</h2>
+      <article>
+        <h3>Mi hija pequeña tiene su primera muela</h3>
+        <p>Después de comer, se quejó de molestias. 
+          <a href="#" aria-label="Leer más sobre la primera muela de mi hija pequeña">Más información</a>
+        </p>
+      </article>
+    </section>
 
-    <p class="importante">Este texto es importante</p>
-  </section>
+    <hr>
 
-  <section id="tooltips">
-    <h2>WAI-ARIA - Tooltips - Ejemplo mal</h2>
-  
-    <form>
-      <fieldset>
-        <legend>Formulario de entrada</legend>
-        <div>
-          <label for="username" class="etiqueta">Usuario</label>
-          <input type="text" id="username" required />
-          <div class="tooltip">Tu usuario es tu mail</div>
-        </div>
-        <div>
-          <label for="password" class="etiqueta">Contraseña</label>
-          <input type="text" id="password" required />
-          <div class="tooltip">Tu contraseña es secreta</div>
-        </div>
-        <button type="button">Enviar</button>
-      </fieldset>
-    </form>
-  </section>
+    <section id="organizacion" aria-labelledby="organizacion">
+      <h2 id="organizacion">Organización</h2>
+      <h3>Nombre de la empresa</h3>
+      <p><em>Eslogan de la empresa</em></p>
 
-  <section id="boton">
-    <h2>WAI-ARIA - Botón que actualizar valor - Ejemplo mal</h2>
+      <section aria-labelledby="noticias">
+        <h4 id="noticias">Noticias</h4>
+        <article>
+          <h5>Noticia 1</h5>
+          <p>Desarrollo de la noticia 1</p>
+        </article>
+        <article>
+          <h5>Noticia 2</h5>
+          <p>Desarrollo de la noticia 2</p>
+        </article>
+      </section>
+    </section>
 
-    <button id="obtener-random" type="button" title="Obtener Random">Obtener Random</button>
-    <span id="random">0</span>
-  </section>
+    <hr>
 
-  <section id="desplegables">
-    <h2>WAI-ARIA - Desplegables - Ejemplo mal</h2>
+    <section id="diagramas" aria-labelledby="diagrama">
+      <h2 id="diagrama">Diagrama</h2>
+      <figure>
+        <img src="./img/disenio-centrado-usuario.png" alt="Diagrama explicando el Diseño Centrado en el Usuario">
+        <figcaption>Representación visual del diseño centrado en el usuario</figcaption>
+      </figure>
+    </section>
 
-    <button id="titulo-desplegable">Despliegame</button>
-    <div id="desplegable" class="hidden">
-      <p>Aquí estoy... ^__^</p>
+    <hr>
+
+  <h2 id="tablas">Tablas</h2>
+
+<table aria-describedby="tabla-horario" role="table">
+  <caption>Horario de la clase 3ºA</caption>
+  <thead>
+    <tr>
+      <th scope="col">Hora</th>
+      <th scope="col">Lunes</th>
+      <th scope="col">Martes</th>
+      <th scope="col">Miércoles</th>
+      <th scope="col">Jueves</th>
+      <th scope="col">Viernes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">10:00</th>
+      <td>Matemáticas</td>
+      <td>Matemáticas</td>
+      <td>Matemáticas</td>
+      <td>Matemáticas</td>
+      <td>Matemáticas</td>
+    </tr>
+    <tr>
+      <th scope="row">11:00</th>
+      <td>Lengua</td>
+      <td>Lengua</td>
+      <td>Lengua</td>
+      <td>Lengua</td>
+      <td>Lengua</td>
+    </tr>
+    <tr>
+      <th scope="row">12:00</th>
+      <td>C. Sociales</td>
+      <td>C. Naturales</td>
+      <td>C. Sociales</td>
+      <td>C. Naturales</td>
+      <td>Deporte</td>
+    </tr>
+    <tr>
+      <th scope="row">13:00</th>
+      <td>Inglés</td>
+      <td>Inglés</td>
+      <td>Inglés</td>
+      <td>Inglés</td>
+      <td>Música</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>En esta tabla puede verse el horario de la clase 3ºA.</p>
+
+<hr />
+
+<h2 id="contraste">Contraste</h2>
+<div class="importante" role="alert" style="color: #000; background-color: #FFD700; padding: 10px; font-weight: bold;">
+  Este texto es importante
+</div>
+
+<hr />
+
+<h2 id="tooltips">WAI-ARIA - Tooltips accesibles</h2>
+<form aria-labelledby="form-tooltip">
+  <fieldset>
+    <legend id="form-tooltip">Formulario de entrada</legend>
+
+    <div>
+      <label for="username">Usuario</label>
+      <input type="text" id="username" aria-describedby="user-tooltip" required />
+      <div id="user-tooltip" class="tooltip" role="tooltip">Tu usuario es tu correo electrónico</div>
     </div>
-  </section>
 
-  <section id="tabskeydown">
-    <h2>WAI-ARIA - Tabs con keydown - Ejemplo mal</h2>
+    <div>
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" aria-describedby="password-tooltip" required />
+      <div id="password-tooltip" class="tooltip" role="tooltip">Tu contraseña es secreta</div>
+    </div>
 
-    <ul class="tablist">
-      <li><a id="tab1" href="#section1" class="tab selected">Sección 1</a></li>
-      <li><a id="tab2" href="#section2" class="tab">Sección 2</a></li>
-    </ul>
-    <div id="section1" class="tabpanel">Este es el cuerpo de la sección UNO</div>
-    <div id="section2" class="tabpanel hidden">Este es el cuerpo de la sección DOS</div>
-  </section>
+    <button type="submit">Enviar</button>
+  </fieldset>
+</form>
 
-</main>
-<footer>
-  <script src="lib/jquery.js"></script>
-  <script src="js/scripts.js"></script>
-</footer>
+<hr />
+
+<h2 id="boton">WAI-ARIA - Botón que actualiza valor</h2>
+<button id="obtener-random" type="button" aria-controls="random" aria-label="Obtener número aleatorio">Obtener número</button>
+<span id="random" role="status" aria-live="polite">0</span>
+
+<hr />
+
+<h2 id="desplegables">WAI-ARIA - Desplegable</h2>
+<button id="titulo-desplegable" aria-expanded="false" aria-controls="desplegable" onclick="toggleDesplegable()">Despliega</button>
+<div id="desplegable" hidden>
+  <p>Aquí estoy... ^__^</p>
+</div>
+
+<script>
+  function toggleDesplegable() {
+    const button = document.getElementById("titulo-desplegable");
+    const panel = document.getElementById("desplegable");
+    const expanded = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", !expanded);
+    panel.hidden = expanded;
+  }
+</script>
+
+<hr />
+
+
+<h2 id="tabskeydown">WAI-ARIA - Tabs accesibles con teclado</h2>
+<div role="tablist" aria-label="Secciones de contenido">
+  <button role="tab" id="tab1" aria-selected="true" aria-controls="section1" tabindex="0" onclick="showTab('1')">Sección 1</button>
+  <button role="tab" id="tab2" aria-selected="false" aria-controls="section2" tabindex="-1" onclick="showTab('2')">Sección 2</button>
+</div>
+
+<div id="section1" role="tabpanel" aria-labelledby="tab1">Este es el cuerpo de la sección UNO</div>
+<div id="section2" role="tabpanel" aria-labelledby="tab2" hidden>Este es el cuerpo de la sección DOS</div>
+
+<script>
+  function showTab(tabNum) {
+    const tab1 = document.getElementById("tab1");
+    const tab2 = document.getElementById("tab2");
+    const section1 = document.getElementById("section1");
+    const section2 = document.getElementById("section2");
+
+    if (tabNum === '1') {
+      tab1.setAttribute("aria-selected", "true");
+      tab1.setAttribute("tabindex", "0");
+      tab2.setAttribute("aria-selected", "false");
+      tab2.setAttribute("tabindex", "-1");
+      section1.hidden = false;
+      section2.hidden = true;
+    } else {
+      tab2.setAttribute("aria-selected", "true");
+      tab2.setAttribute("tabindex", "0");
+      tab1.setAttribute("aria-selected", "false");
+      tab1.setAttribute("tabindex", "-1");
+      section1.hidden = true;
+      section2.hidden = false;
+    }
+  }
+</script>
+
+<hr />
+
 </body>
+
 </html>
